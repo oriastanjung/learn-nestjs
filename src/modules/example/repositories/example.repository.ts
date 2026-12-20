@@ -39,7 +39,7 @@ export class ExampleRepository {
       with: {
         user: {
           columns: {
-            password: false,
+            passwordHash: false
           },
         },
         notes: {
