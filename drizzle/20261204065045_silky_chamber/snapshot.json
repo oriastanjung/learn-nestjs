@@ -1,0 +1,193 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "905e23b5-834d-4434-a8dd-fdff1e5e2679",
+  "prevIds": [
+    "b48cf313-3dc5-44f0-a1f4-6796631a8035"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "example_notes"
+      ],
+      "writes": [
+        "s|tbl|public.example_notes",
+        "n|tbl|public.example_notes",
+        "e|tbl|public.example_notes",
+        "n|rel|public.example_notes",
+        "n|type|public.example_notes",
+        "n|rel|public.example_notes_pkey"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "example_notes"
+      ],
+      "writes": [
+        "s|fk|public.example_notes.example_notes_exampleId_examples_id_fkey",
+        "n|fk|public.example_notes.example_notes_exampleId_examples_id_fkey",
+        "e|fk|public.example_notes.example_notes_exampleId_examples_id_fkey",
+        "n|con|public.example_notes.example_notes_exampleId_examples_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.example_notes",
+        "n|sch|public",
+        "n|tbl|public.examples",
+        "n|sch|public",
+        "n|col|public.example_notes.exampleId",
+        "n|col|public.examples.id",
+        "e|uniqueness|public.examples.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "example_notes",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "id",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "gen_random_uuid()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "note",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "exampleId",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "deleted_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "example_notes_exampleId_examples_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "exampleId"
+        ],
+        "schemaTo": "public",
+        "tableTo": "examples",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "example_notes",
+        "name": "example_notes_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    }
+  ]
+}

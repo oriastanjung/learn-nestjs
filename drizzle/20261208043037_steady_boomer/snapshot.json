@@ -1,0 +1,525 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "5319401f-e058-4a8b-9863-5405450a97c4",
+  "prevIds": [
+    "905e23b5-834d-4434-a8dd-fdff1e5e2679"
+  ],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": [
+        "table",
+        "public",
+        "sessions"
+      ],
+      "writes": [
+        "s|tbl|public.sessions",
+        "n|tbl|public.sessions",
+        "e|tbl|public.sessions",
+        "n|rel|public.sessions",
+        "n|type|public.sessions",
+        "n|rel|public.sessions_pkey",
+        "n|rel|public.sessions_refreshTokenHash_key"
+      ],
+      "reads": [
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "example_notes",
+        "created_at"
+      ],
+      "writes": [
+        "s|col|public.example_notes.created_at",
+        "n|col|public.example_notes.created_at",
+        "s|col|public.example_notes.createdAt",
+        "n|col|public.example_notes.createdAt"
+      ],
+      "reads": [
+        "n|tbl|public.example_notes",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "example_notes",
+        "updated_at"
+      ],
+      "writes": [
+        "s|col|public.example_notes.updated_at",
+        "n|col|public.example_notes.updated_at",
+        "s|col|public.example_notes.updatedAt",
+        "n|col|public.example_notes.updatedAt"
+      ],
+      "reads": [
+        "n|tbl|public.example_notes",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "example_notes",
+        "deleted_at"
+      ],
+      "writes": [
+        "s|col|public.example_notes.deleted_at",
+        "n|col|public.example_notes.deleted_at",
+        "s|col|public.example_notes.deletedAt",
+        "n|col|public.example_notes.deletedAt"
+      ],
+      "reads": [
+        "n|tbl|public.example_notes",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "examples",
+        "created_at"
+      ],
+      "writes": [
+        "s|col|public.examples.created_at",
+        "n|col|public.examples.created_at",
+        "s|col|public.examples.createdAt",
+        "n|col|public.examples.createdAt"
+      ],
+      "reads": [
+        "n|tbl|public.examples",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "examples",
+        "updated_at"
+      ],
+      "writes": [
+        "s|col|public.examples.updated_at",
+        "n|col|public.examples.updated_at",
+        "s|col|public.examples.updatedAt",
+        "n|col|public.examples.updatedAt"
+      ],
+      "reads": [
+        "n|tbl|public.examples",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "examples",
+        "deleted_at"
+      ],
+      "writes": [
+        "s|col|public.examples.deleted_at",
+        "n|col|public.examples.deleted_at",
+        "s|col|public.examples.deletedAt",
+        "n|col|public.examples.deletedAt"
+      ],
+      "reads": [
+        "n|tbl|public.examples",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "created_at"
+      ],
+      "writes": [
+        "s|col|public.users.created_at",
+        "n|col|public.users.created_at",
+        "s|col|public.users.createdAt",
+        "n|col|public.users.createdAt"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "updated_at"
+      ],
+      "writes": [
+        "s|col|public.users.updated_at",
+        "n|col|public.users.updated_at",
+        "s|col|public.users.updatedAt",
+        "n|col|public.users.updatedAt"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "rename_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "deleted_at"
+      ],
+      "writes": [
+        "s|col|public.users.deleted_at",
+        "n|col|public.users.deleted_at",
+        "s|col|public.users.deletedAt",
+        "n|col|public.users.deletedAt"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public"
+      ]
+    },
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "public",
+        "sessions",
+        "sessions_user_id_created_at_idx"
+      ],
+      "writes": [
+        "s|idx|public.sessions_user_id_created_at_idx",
+        "n|idx|public.sessions_user_id_created_at_idx",
+        "e|idx|public.sessions_user_id_created_at_idx",
+        "n|rel|public.sessions_user_id_created_at_idx"
+      ],
+      "reads": [
+        "n|tbl|public.sessions",
+        "n|sch|public",
+        "n|col|public.sessions.userId",
+        "n|col|public.sessions.createdAt"
+      ]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": [
+        "table",
+        "public",
+        "sessions"
+      ],
+      "writes": [
+        "s|fk|public.sessions.sessions_userId_users_id_fkey",
+        "n|fk|public.sessions.sessions_userId_users_id_fkey",
+        "e|fk|public.sessions.sessions_userId_users_id_fkey",
+        "n|con|public.sessions.sessions_userId_users_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|public.sessions",
+        "n|sch|public",
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.sessions.userId",
+        "n|col|public.users.id",
+        "e|uniqueness|public.users.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"example_notes\",\"created_at\"]",
+      "set": {
+        "name": "createdAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"example_notes\",\"updated_at\"]",
+      "set": {
+        "name": "updatedAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"example_notes\",\"deleted_at\"]",
+      "set": {
+        "name": "deletedAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"examples\",\"created_at\"]",
+      "set": {
+        "name": "createdAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"examples\",\"updated_at\"]",
+      "set": {
+        "name": "updatedAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"examples\",\"deleted_at\"]",
+      "set": {
+        "name": "deletedAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"users\",\"created_at\"]",
+      "set": {
+        "name": "createdAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"users\",\"updated_at\"]",
+      "set": {
+        "name": "updatedAt"
+      }
+    },
+    {
+      "op": "rename",
+      "key": "columns\u0000[\"public\",\"users\",\"deleted_at\"]",
+      "set": {
+        "name": "deletedAt"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "name": "sessions",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "id",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "gen_random_uuid()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "ipAddress",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "device",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "browser",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "refreshTokenHash",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "userId",
+        "type": "uuid",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "expiresAt",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "createdAt",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "sessions_user_id_created_at_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "userId",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "createdAt",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": null,
+        "with": "",
+        "method": "btree",
+        "entityType": "indexes"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "sessions_userId_users_id_fkey",
+        "nameExplicit": false,
+        "columns": [
+          "userId"
+        ],
+        "schemaTo": "public",
+        "tableTo": "users",
+        "columnsTo": [
+          "id"
+        ],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "sessions_pkey",
+        "columns": [
+          "id"
+        ],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "sessions",
+        "name": "sessions_refreshTokenHash_key",
+        "nameExplicit": false,
+        "columns": [
+          "refreshTokenHash"
+        ],
+        "nullsNotDistinct": false,
+        "entityType": "uniques"
+      }
+    }
+  ]
+}
